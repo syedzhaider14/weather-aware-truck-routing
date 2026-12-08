@@ -1,0 +1,21 @@
+# Render Blueprint: one Docker web service (Django API + built React app on the same origin).
+services:
+  - type: web
+    name: weather-aware-truck-routing
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health/
+    autoDeploy: true
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "false"
+      # One process: the cache and rate limits are in memory, so they must not be split
+      # across workers. Add REDIS_URL before raising WEB_CONCURRENCY.
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: GUNICORN_THREADS
+        value: "8"
+      # RENDER_EXTERNAL_HOSTNAME is provided by Render and added to ALLOWED_HOSTS automatically.

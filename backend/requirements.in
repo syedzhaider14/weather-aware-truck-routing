@@ -1,0 +1,13 @@
+# Direct dependencies and the versions they support. Edit this file, then regenerate the pins in
+# requirements.txt (pip install -r requirements.in in a fresh venv, then pip freeze), so Docker, CI
+# and Render install exactly what was tested.
+Django>=5.2,<6
+djangorestframework>=3.15
+django-cors-headers>=4.4
+drf-spectacular>=0.28
+requests>=2.32
+numpy>=2.1
+whitenoise>=6.8
+gunicorn>=23
+redis>=5.2
+python-dotenv>=1.0

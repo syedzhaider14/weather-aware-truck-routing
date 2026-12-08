@@ -1,0 +1,27 @@
+# Pinned production dependencies (direct and transitive), generated from requirements.in.
+asgiref==3.13.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+Django==5.2.20
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+drf-spectacular==0.30.0
+gunicorn==27.0.1
+idna==3.21
+inflection==0.5.1
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+numpy==2.5.5
+python-dotenv==1.2.4
+PyYAML==6.0.4
+redis==8.2.0
+referencing==0.37.0
+requests==2.34.2
+rpds-py==2026.9.1
+sqlparse==0.6.1
+typing_extensions==4.16.0
+tzdata==2026.6; sys_platform == "win32"
+uritemplate==4.2.0
+urllib3==2.8.0
+whitenoise==6.12.0
